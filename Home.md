@@ -1,4 +1,4 @@
-# Welcome to the Basic-Discord-Giphy-Bot wiki!
+# Welcome to the Basic Discord Giphy Bot Wiki!
 ## How to use this Bot
 ### Prerequisites (Stuff you need first)
 Java 1.8 installed
